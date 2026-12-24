@@ -785,7 +785,7 @@ struct TempoMacApp: App {
         }
         .windowResizability(.contentSize)
 
-        Window("Tempo for Claude", id: "stats-detail") {
+        Window(TempoBranding.appName, id: "stats-detail") {
             DetailWindowView(coordinator: coordinator, history: coordinator.history, localDB: coordinator.localDB)
                 .applyClaudeAppearance(coordinator.settings.appearanceMode)
                 .syncWindowAppearance(coordinator.settings.appearanceMode)

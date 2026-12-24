@@ -68,7 +68,7 @@ The Insights tab SHALL display the existing insights content with more vertical 
 
 ### Requirement: Detail window header shows only title and account info
 The detail window header SHALL display:
-- Left: "Tempo for Claude" title in `.title3.weight(.semibold)`
+- Left: "Tempo Usage Monitor" title in `.title3.weight(.semibold)`
 - Right: account email in `.callout` in `TempoTheme.textSecondary`
 - The gear settings icon SHALL be removed from the header entirely
 

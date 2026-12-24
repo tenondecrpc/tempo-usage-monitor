@@ -55,7 +55,10 @@ enum AppearanceMode: String, CaseIterable, Codable {
 
 // MARK: - ClaudeCodeTheme
 
-/// Unified design token system sourced from the official Claude Code Dark/Light palette.
+/// Unified design token system for Tempo: cool graphite neutrals with an
+/// electric violet accent. Values are Tempo's own; do not source them from
+/// another product's palette. `tools/generate_app_icons.swift` mirrors the
+/// accent for the app icon.
 ///
 /// On macOS/iOS, tokens resolve through platform-native dynamic color providers so they
 /// automatically track the effective appearance of the hosting window or trait collection.
@@ -78,60 +81,60 @@ enum ClaudeCodeTheme {
     // MARK: Backgrounds
 
     static var background: Color {
-        adaptive(dark: (0.0784, 0.0784, 0.0745), light: (0.9804, 0.9765, 0.9608))
+        adaptive(dark: (0.0980, 0.0980, 0.1098), light: (0.9725, 0.9725, 0.9804))
     }
     static var surface: Color {
-        adaptive(dark: (0.1216, 0.1137, 0.1020), light: (0.9412, 0.9333, 0.9020))
+        adaptive(dark: (0.1333, 0.1333, 0.1490), light: (0.9412, 0.9412, 0.9569))
     }
     static var card: Color {
-        adaptive(dark: (0.1686, 0.1647, 0.1529), light: (0.9176, 0.9059, 0.8745))
+        adaptive(dark: (0.1725, 0.1725, 0.1961), light: (0.9098, 0.9098, 0.9333))
     }
 
     // MARK: Accent
 
     static var accent: Color {
-        adaptive(dark: (0.7882, 0.3922, 0.2588), light: (0.8000, 0.4706, 0.3608))
+        adaptive(dark: (0.5569, 0.3922, 0.9608), light: (0.4275, 0.2471, 0.8784))
     }
     static var accentLight: Color {
-        adaptive(dark: (0.8510, 0.4667, 0.3412), light: (0.7882, 0.3922, 0.2588))
+        adaptive(dark: (0.6627, 0.5451, 0.9804), light: (0.4863, 0.3020, 0.9294))
     }
     static var accentMuted: Color { accent.opacity(0.15) }
 
     // MARK: Text
 
     static var textPrimary: Color {
-        adaptive(dark: (0.9176, 0.9059, 0.8745), light: (0.1020, 0.0980, 0.0902))
+        adaptive(dark: (0.9333, 0.9333, 0.9529), light: (0.0980, 0.0980, 0.1176))
     }
     static var textSecondary: Color {
-        adaptive(dark: (0.6627, 0.6392, 0.6039), light: (0.4196, 0.4000, 0.3725))
+        adaptive(dark: (0.6275, 0.6275, 0.6706), light: (0.3804, 0.3804, 0.4235))
     }
     static var textTertiary: Color {
-        adaptive(dark: (0.4196, 0.4000, 0.3725), light: (0.5529, 0.5294, 0.4902))
+        adaptive(dark: (0.5020, 0.5020, 0.5451), light: (0.4627, 0.4627, 0.5098))
     }
 
     // MARK: Borders / Tracks
 
     static var border: Color {
-        adaptive(dark: (0.2902, 0.2784, 0.2471), light: (0.8510, 0.8353, 0.8000))
+        adaptive(dark: (0.2431, 0.2431, 0.2745), light: (0.8353, 0.8353, 0.8667))
     }
     static var progressTrack: Color { border }
 
     // MARK: Status
 
     static var success: Color {
-        adaptive(dark: (0.6039, 0.7922, 0.5255), light: (0.1804, 0.4863, 0.2980))
+        adaptive(dark: (0.2980, 0.7608, 0.5529), light: (0.1059, 0.5216, 0.3451))
     }
     static var warning: Color {
-        adaptive(dark: (0.9098, 0.7882, 0.4196), light: (0.5412, 0.3843, 0.1255))
+        adaptive(dark: (0.9765, 0.7333, 0.2314), light: (0.5804, 0.4000, 0.0000))
     }
     static var error: Color {
-        adaptive(dark: (0.8314, 0.4588, 0.3882), light: (0.6588, 0.2941, 0.2275))
+        adaptive(dark: (0.9373, 0.3255, 0.3882), light: (0.7686, 0.1647, 0.2431))
     }
     static var info: Color {
-        adaptive(dark: (0.3804, 0.6667, 0.9490), light: (0.1255, 0.4980, 0.8706))
+        adaptive(dark: (0.3020, 0.6000, 0.8784), light: (0.1176, 0.4353, 0.7686))
     }
     static var highlight: Color {
-        adaptive(dark: (0.6078, 0.5294, 0.9608), light: (0.4157, 0.3569, 0.8000))
+        adaptive(dark: (0.2510, 0.7686, 0.8157), light: (0.0392, 0.5216, 0.5804))
     }
     static var destructive: Color { error }
 
@@ -261,25 +264,25 @@ extension ClaudeCodeTheme {
     enum Usage {
         // Common utilization palette across macOS, iOS, watchOS, widgets,
         // and the menu bar:
-        // 0..<60%  = yellow
+        // 0..<60%  = violet (brand accent)
         // 60..<80% = orange
         // 80...100% = red
         static var normal: Color {
             ClaudeCodeTheme.adaptive(
-                dark: (0.9098, 0.7882, 0.4196),
-                light: (0.5412, 0.3843, 0.1255)
+                dark: (0.5569, 0.3922, 0.9608),
+                light: (0.4275, 0.2471, 0.8784)
             )
         }
         static var warning: Color {
             ClaudeCodeTheme.adaptive(
-                dark: (0.9294, 0.5529, 0.2784),
-                light: (0.7608, 0.3294, 0.1216)
+                dark: (0.9843, 0.5529, 0.2353),
+                light: (0.7569, 0.3255, 0.0471)
             )
         }
         static var critical: Color {
             ClaudeCodeTheme.adaptive(
-                dark: (0.8980, 0.3529, 0.2902),
-                light: (0.7176, 0.2314, 0.1804)
+                dark: (0.9373, 0.3255, 0.3882),
+                light: (0.7686, 0.1647, 0.2431)
             )
         }
         static var session: Color { normal }
@@ -289,20 +292,20 @@ extension ClaudeCodeTheme {
         #if os(macOS)
         static var menuBarNormal: NSColor {
             ClaudeCodeTheme.dynamicNSColor(
-                dark: (0.9098, 0.7882, 0.4196),
-                light: (0.5412, 0.3843, 0.1255)
+                dark: (0.5569, 0.3922, 0.9608),
+                light: (0.4275, 0.2471, 0.8784)
             )
         }
         static var menuBarWarning: NSColor {
             ClaudeCodeTheme.dynamicNSColor(
-                dark: (0.9294, 0.5529, 0.2784),
-                light: (0.7608, 0.3294, 0.1216)
+                dark: (0.9843, 0.5529, 0.2353),
+                light: (0.7569, 0.3255, 0.0471)
             )
         }
         static var menuBarCritical: NSColor {
             ClaudeCodeTheme.dynamicNSColor(
-                dark: (0.8980, 0.3529, 0.2902),
-                light: (0.7176, 0.2314, 0.1804)
+                dark: (0.9373, 0.3255, 0.3882),
+                light: (0.7686, 0.1647, 0.2431)
             )
         }
         #endif

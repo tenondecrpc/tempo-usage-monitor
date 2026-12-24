@@ -75,7 +75,7 @@
 /* Begin PBXFileReference section */
 		7731EEDA2F76AD1800C84A59 /* Tempo.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Tempo.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		7731EEEC2F76AD3700C84A59 /* Tempo Watch.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Tempo Watch.app"; sourceTree = BUILT_PRODUCTS_DIR; };
-		7765DF702F78226F00A8EEB8 /* TempoForClaude.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = TempoForClaude.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		7765DF702F78226F00A8EEB8 /* Tempo Usage Monitor.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Tempo Usage Monitor.app"; sourceTree = BUILT_PRODUCTS_DIR; };
 		A10000000000000000000031 /* Tempo iOS Widget.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = "Tempo iOS Widget.appex"; sourceTree = BUILT_PRODUCTS_DIR; };
 		A10000000000000000000032 /* Tempo macOS Widget.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = "Tempo macOS Widget.appex"; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
@@ -171,7 +171,7 @@
 				7731EEDA2F76AD1800C84A59 /* Tempo.app */,
 				A10000000000000000000031 /* Tempo iOS Widget.appex */,
 				7731EEEC2F76AD3700C84A59 /* Tempo Watch.app */,
-				7765DF702F78226F00A8EEB8 /* TempoForClaude.app */,
+				7765DF702F78226F00A8EEB8 /* Tempo Usage Monitor.app */,
 				A10000000000000000000032 /* Tempo macOS Widget.appex */,
 			);
 			name = Products;
@@ -252,7 +252,7 @@
 			packageProductDependencies = (
 			);
 			productName = "Tempo macOS";
-			productReference = 7765DF702F78226F00A8EEB8 /* TempoForClaude.app */;
+			productReference = 7765DF702F78226F00A8EEB8 /* Tempo Usage Monitor.app */;
 			productType = "com.apple.product-type.application";
 		};
 		A10000000000000000000061 /* Tempo iOS Widget */ = {
@@ -585,7 +585,7 @@
 				ENABLE_USER_SELECTED_FILES = readonly;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = "Tempo-Info.plist";
-				INFOPLIST_KEY_CFBundleDisplayName = "Tempo For Claude";
+				INFOPLIST_KEY_CFBundleDisplayName = Tempo;
 				INFOPLIST_KEY_CFBundleURLTypes = "{\n    CFBundleTypeRole = Editor;\n    CFBundleURLName = \"com.tenondev.tempo.claude\";\n    CFBundleURLSchemes =     (\n        tempoforclaude\n    );\n}";
 				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.developer-tools";
 				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphoneos*]" = YES;
@@ -599,7 +599,7 @@
 				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
 				LD_RUNPATH_SEARCH_PATHS = "@executable_path/Frameworks";
 				"LD_RUNPATH_SEARCH_PATHS[sdk=macosx*]" = "@executable_path/../Frameworks";
-				MARKETING_VERSION = 1.2.11;
+				MARKETING_VERSION = 1.3.0;
 				PRODUCT_BUNDLE_IDENTIFIER = "$(TEMPO_BASE_BUNDLE_IDENTIFIER)";
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				PROVISIONING_PROFILE_SPECIFIER = "";
@@ -633,7 +633,7 @@
 				ENABLE_USER_SELECTED_FILES = readonly;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = "Tempo-Info.plist";
-				INFOPLIST_KEY_CFBundleDisplayName = "Tempo For Claude";
+				INFOPLIST_KEY_CFBundleDisplayName = Tempo;
 				INFOPLIST_KEY_CFBundleURLTypes = "{\n    CFBundleTypeRole = Editor;\n    CFBundleURLName = \"com.tenondev.tempo.claude\";\n    CFBundleURLSchemes =     (\n        tempoforclaude\n    );\n}";
 				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.developer-tools";
 				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphoneos*]" = YES;
@@ -647,7 +647,7 @@
 				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
 				LD_RUNPATH_SEARCH_PATHS = "@executable_path/Frameworks";
 				"LD_RUNPATH_SEARCH_PATHS[sdk=macosx*]" = "@executable_path/../Frameworks";
-				MARKETING_VERSION = 1.2.11;
+				MARKETING_VERSION = 1.3.0;
 				PRODUCT_BUNDLE_IDENTIFIER = "$(TEMPO_BASE_BUNDLE_IDENTIFIER)";
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				PROVISIONING_PROFILE_SPECIFIER = "";
@@ -676,12 +676,12 @@
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = NO;
 				INFOPLIST_FILE = "Config/TempoWatch-Info.plist";
-				INFOPLIST_KEY_CFBundleDisplayName = "Tempo For Claude";
+				INFOPLIST_KEY_CFBundleDisplayName = Tempo;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				MARKETING_VERSION = 1.2.11;
+				MARKETING_VERSION = 1.3.0;
 				PRODUCT_BUNDLE_IDENTIFIER = "$(TEMPO_BASE_BUNDLE_IDENTIFIER).watchkitapp";
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				PROVISIONING_PROFILE_SPECIFIER = "";
@@ -712,12 +712,12 @@
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = NO;
 				INFOPLIST_FILE = "Config/TempoWatch-Info.plist";
-				INFOPLIST_KEY_CFBundleDisplayName = "Tempo For Claude";
+				INFOPLIST_KEY_CFBundleDisplayName = Tempo;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				MARKETING_VERSION = 1.2.11;
+				MARKETING_VERSION = 1.3.0;
 				PRODUCT_BUNDLE_IDENTIFIER = "$(TEMPO_BASE_BUNDLE_IDENTIFIER).watchkitapp";
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				PROVISIONING_PROFILE_SPECIFIER = "";
@@ -763,7 +763,7 @@
 				ENABLE_USER_SELECTED_FILES = readwrite;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = "Tempo-Info.plist";
-				INFOPLIST_KEY_CFBundleDisplayName = "Tempo For Claude";
+				INFOPLIST_KEY_CFBundleDisplayName = "Tempo Usage Monitor";
 				INFOPLIST_KEY_CFBundleURLTypes = "{\n    CFBundleTypeRole = Editor;\n    CFBundleURLName = \"com.tenondev.tempo.claude\";\n    CFBundleURLSchemes =     (\n        tempoforclaude\n    );\n}";
 				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.developer-tools";
 				INFOPLIST_KEY_LSUIElement = YES;
@@ -773,9 +773,9 @@
 					"@executable_path/../Frameworks",
 				);
 				MACOSX_DEPLOYMENT_TARGET = 26.0;
-				MARKETING_VERSION = 1.2.11;
+				MARKETING_VERSION = 1.3.0;
 				PRODUCT_BUNDLE_IDENTIFIER = "$(TEMPO_BASE_BUNDLE_IDENTIFIER)";
-				PRODUCT_NAME = TempoForClaude;
+				PRODUCT_NAME = "Tempo Usage Monitor";
 				REGISTER_APP_GROUPS = YES;
 				SDKROOT = macosx;
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
@@ -813,7 +813,7 @@
 				ENABLE_USER_SELECTED_FILES = readwrite;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = "Tempo-Info.plist";
-				INFOPLIST_KEY_CFBundleDisplayName = "Tempo For Claude";
+				INFOPLIST_KEY_CFBundleDisplayName = "Tempo Usage Monitor";
 				INFOPLIST_KEY_CFBundleURLTypes = "{\n    CFBundleTypeRole = Editor;\n    CFBundleURLName = \"com.tenondev.tempo.claude\";\n    CFBundleURLSchemes =     (\n        tempoforclaude\n    );\n}";
 				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.developer-tools";
 				INFOPLIST_KEY_LSUIElement = YES;
@@ -823,9 +823,9 @@
 					"@executable_path/../Frameworks",
 				);
 				MACOSX_DEPLOYMENT_TARGET = 26.0;
-				MARKETING_VERSION = 1.2.11;
+				MARKETING_VERSION = 1.3.0;
 				PRODUCT_BUNDLE_IDENTIFIER = "$(TEMPO_BASE_BUNDLE_IDENTIFIER)";
-				PRODUCT_NAME = TempoForClaude;
+				PRODUCT_NAME = "Tempo Usage Monitor";
 				REGISTER_APP_GROUPS = YES;
 				SDKROOT = macosx;
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
@@ -857,7 +857,7 @@
 					"@executable_path/Frameworks",
 					"@executable_path/../../Frameworks",
 				);
-				MARKETING_VERSION = 1.2.11;
+				MARKETING_VERSION = 1.3.0;
 				PRODUCT_BUNDLE_IDENTIFIER = "$(TEMPO_BASE_BUNDLE_IDENTIFIER).ioswidget";
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SDKROOT = auto;
@@ -893,7 +893,7 @@
 					"@executable_path/Frameworks",
 					"@executable_path/../../Frameworks",
 				);
-				MARKETING_VERSION = 1.2.11;
+				MARKETING_VERSION = 1.3.0;
 				PRODUCT_BUNDLE_IDENTIFIER = "$(TEMPO_BASE_BUNDLE_IDENTIFIER).ioswidget";
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SDKROOT = auto;
@@ -929,7 +929,7 @@
 					"@executable_path/../../../../Frameworks",
 				);
 				MACOSX_DEPLOYMENT_TARGET = 26.0;
-				MARKETING_VERSION = 1.2.11;
+				MARKETING_VERSION = 1.3.0;
 				PRODUCT_BUNDLE_IDENTIFIER = "$(TEMPO_BASE_BUNDLE_IDENTIFIER).macwidget";
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				REGISTER_APP_GROUPS = YES;
@@ -965,7 +965,7 @@
 					"@executable_path/../../../../Frameworks",
 				);
 				MACOSX_DEPLOYMENT_TARGET = 26.0;
-				MARKETING_VERSION = 1.2.11;
+				MARKETING_VERSION = 1.3.0;
 				PRODUCT_BUNDLE_IDENTIFIER = "$(TEMPO_BASE_BUNDLE_IDENTIFIER).macwidget";
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				REGISTER_APP_GROUPS = YES;

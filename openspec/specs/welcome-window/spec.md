@@ -9,7 +9,7 @@ A separate macOS window (SwiftUI `Window` scene, id "welcome") SHALL open when t
 
 #### Scenario: Window opens on Sign In click
 - **WHEN** the user clicks "Sign In" in the not-signed-in popover
-- **THEN** the popover closes and a centered "Welcome to Tempo for Claude" window appears
+- **THEN** the popover closes and a centered "Welcome to Tempo" window appears
 
 #### Scenario: Window is a separate scene from MenuBarExtra
 - **WHEN** the Welcome window is open
@@ -25,28 +25,28 @@ A separate macOS window (SwiftUI `Window` scene, id "welcome") SHALL open when t
 
 ### Requirement: Welcome window shows onboarding content
 The window SHALL display:
-1. Large bold title: "Welcome to Tempo for Claude"
+1. Large bold title: "Welcome to Tempo"
 2. Subtitle: "Track your Claude usage right from your menu bar."
 3. A preview area showing a ring gauge mockup (concentric rings with hardcoded ~49% session, ~4% weekly values) instead of a flat progress bar mockup
 4. Two action buttons at the bottom, side by side
 
 #### Scenario: Onboarding content visible
 - **WHEN** the Welcome window is displayed
-- **THEN** the title "Welcome to Tempo for Claude", subtitle, ring gauge preview, and sign-in buttons are all visible
+- **THEN** the title "Welcome to Tempo", subtitle, ring gauge preview, and sign-in buttons are all visible
 
 #### Scenario: Ring preview shows approximate usage
 - **WHEN** the Welcome window is displayed
 - **THEN** the preview shows hardcoded concentric rings at ~49% session (inner, violet) and ~4% weekly (outer, blue)
 
-### Requirement: Sign in with Anthropic starts OAuth without CLI Keychain access
-The "Sign in with Anthropic" button SHALL start the OAuth PKCE browser flow without reading the Claude Code CLI Keychain slot. OAuth token exchange SHALL store Tempo-owned credentials in Tempo's per-account Keychain slot.
+### Requirement: Browser sign-in starts OAuth without CLI Keychain access
+The "Sign in to your account" button SHALL start the OAuth PKCE browser flow without reading the Claude Code CLI Keychain slot. OAuth token exchange SHALL store Tempo-owned credentials in Tempo's per-account Keychain slot.
 
 #### Scenario: Valid Tempo OAuth credentials restore session without browser
 - **WHEN** the app launches and valid Tempo OAuth credentials exist in Keychain
 - **THEN** the session is restored as `webOAuth` without reading the Claude Code CLI Keychain slot
 
 #### Scenario: OAuth button starts browser flow
-- **WHEN** the user clicks "Sign in with Anthropic"
+- **WHEN** the user clicks "Sign in to your account"
 - **THEN** the OAuth PKCE authorization URL is opened in the default browser
 
 ### Requirement: CLI fallback is explicit and cached
@@ -58,7 +58,7 @@ The "Use existing Claude Code CLI session" button SHALL be the only Welcome wind
 
 #### Scenario: Expired CLI token does not restore session
 - **WHEN** the user clicks "Use existing Claude Code CLI session" and the only available Claude Code CLI token is expired
-- **THEN** Tempo does not refresh Claude Code credentials and asks the user to sign in with Anthropic instead
+- **THEN** Tempo does not refresh Claude Code credentials and asks the user to use the browser sign-in instead
 
 ### Requirement: Sign in with Email button is a disabled placeholder
 The "Sign in with Email" button SHALL have a `TempoTheme.surface` background with `TempoTheme.textPrimary` text and an envelope icon. It SHALL be visually distinct as non-functional (reduced opacity or "Coming Soon" label).

@@ -27,7 +27,7 @@ import WidgetKit
 struct SelectAccountIntent: AppIntent, WidgetConfigurationIntent {
     static var title: LocalizedStringResource = "Select Account"
     static var description = IntentDescription(
-        "Choose which Anthropic account this widget displays. Leave empty to follow the active account."
+        "Choose which account this widget displays. Leave empty to follow the active account."
     )
 
     /// Optional by design: `nil` means "render the currently active account's

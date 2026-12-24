@@ -377,8 +377,8 @@ struct WidgetSmokeTest {
     // MARK: - Built widget bundle
 
     private static func assertBuiltMacWidgetBundle() throws {
-        let appPath = "/tmp/tempo-macos-final/Debug/TempoForClaude.app/Contents/Info.plist"
-        let widgetPath = "/tmp/tempo-macos-final/Debug/TempoForClaude.app/Contents/PlugIns/Tempo macOS Widget.appex/Contents/Info.plist"
+        let appPath = "/tmp/tempo-macos-final/Debug/Tempo Usage Monitor.app/Contents/Info.plist"
+        let widgetPath = "/tmp/tempo-macos-final/Debug/Tempo Usage Monitor.app/Contents/PlugIns/Tempo macOS Widget.appex/Contents/Info.plist"
 
         let appInfo = try loadPlist(at: appPath)
         let widgetInfo = try loadPlist(at: widgetPath)

@@ -97,7 +97,7 @@ struct DashboardPopoverView: View {
             if usage.isDoubleLimitPromoActive == true {
                 HStack(spacing: 6) {
                     Spacer()
-                    Label("2x promo active", systemImage: "sparkles")
+                    Label("2x promo active", systemImage: "bolt.fill")
                         .font(.caption.weight(.semibold))
                         .foregroundStyle(ClaudeCodeTheme.warning)
                         .padding(.horizontal, 10)

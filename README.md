@@ -1,17 +1,19 @@
-# Tempo for Claude
+# Tempo Usage Monitor
 
 A macOS menu bar app that tracks your Claude Code token and credit usage in real time, with an Apple Watch companion for haptic alerts when a session ends. Supports multiple Anthropic accounts simultaneously - personal, work, or any combination.
 
-[![CI - Build](https://github.com/tenondecrpc/tempo-for-claude/actions/workflows/build.yml/badge.svg)](https://github.com/tenondecrpc/tempo-for-claude/actions/workflows/build.yml)
-[![Security - CodeQL (Swift)](https://github.com/tenondecrpc/tempo-for-claude/actions/workflows/codeql.yml/badge.svg)](https://github.com/tenondecrpc/tempo-for-claude/actions/workflows/codeql.yml)
-[![Security - Dependency Review](https://github.com/tenondecrpc/tempo-for-claude/actions/workflows/dependency-review.yml/badge.svg)](https://github.com/tenondecrpc/tempo-for-claude/actions/workflows/dependency-review.yml)
+Tempo is an independent project. It is not affiliated with or endorsed by Anthropic.
+
+[![CI - Build](https://github.com/tenondecrpc/tempo-usage-monitor/actions/workflows/build.yml/badge.svg)](https://github.com/tenondecrpc/tempo-usage-monitor/actions/workflows/build.yml)
+[![Security - CodeQL (Swift)](https://github.com/tenondecrpc/tempo-usage-monitor/actions/workflows/codeql.yml/badge.svg)](https://github.com/tenondecrpc/tempo-usage-monitor/actions/workflows/codeql.yml)
+[![Security - Dependency Review](https://github.com/tenondecrpc/tempo-usage-monitor/actions/workflows/dependency-review.yml/badge.svg)](https://github.com/tenondecrpc/tempo-usage-monitor/actions/workflows/dependency-review.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
 ## Download
 
 Tempo is available on the App Store:
 
-**[Download Tempo for Claude on the App Store](https://apps.apple.com/us/app/tempo-for-claude/id6762001047)**
+**[Download Tempo Usage Monitor on the App Store](https://apps.apple.com/app/id6762001047)**
 
 Install the app on your Apple devices and keep usage tracking in sync through iCloud.
 

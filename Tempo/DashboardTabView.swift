@@ -137,7 +137,7 @@ struct DashboardTabView: View {
         card {
             VStack(alignment: .leading, spacing: 12) {
                 if usage.isDoubleLimitPromoActive == true {
-                    Label("2x promo active", systemImage: "sparkles")
+                    Label("2x promo active", systemImage: "bolt.fill")
                         .font(.caption.weight(.semibold))
                         .foregroundStyle(ClaudeCodeTheme.warning)
                 }
@@ -236,7 +236,7 @@ struct DashboardTabView: View {
     private var demoBanner: some View {
         card {
             HStack(alignment: .center, spacing: 10) {
-                Image(systemName: "sparkles")
+                Image(systemName: "info.circle.fill")
                     .foregroundStyle(ClaudeCodeTheme.warning)
                 VStack(alignment: .leading, spacing: 2) {
                     Text("Demo Mode")
@@ -458,7 +458,7 @@ private struct AccountsSheetView: View {
     @Binding var isPresented: Bool
 
     private let addAccountFooterText =
-        "To add an account, open Tempo for Claude on your Mac and sign in."
+        "To add an account, open Tempo on your Mac and sign in."
 
     private let emptyStateText =
         "No accounts yet. Sign in on your Mac to get started."

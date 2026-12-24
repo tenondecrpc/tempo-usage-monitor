@@ -77,8 +77,8 @@ struct WelcomeWindowView: View {
                 primaryCTA
 
                 Text(isAddingAccount
-                     ? "Anthropic OAuth verifies the email so this account stays isolated from the current one."
-                     : "Recommended. Verified via Anthropic so account data stays cleanly isolated.")
+                     ? "Opens the Claude sign-in page in your browser to verify the new account."
+                     : "Recommended. Opens the Claude sign-in page in your browser.")
                     .font(.caption)
                     .foregroundStyle(ClaudeCodeTheme.textSecondary)
                     .multilineTextAlignment(.center)
@@ -100,6 +100,13 @@ struct WelcomeWindowView: View {
                     .foregroundStyle(ClaudeCodeTheme.textSecondary)
                     .padding(.top, 4)
                 }
+
+                Text(TempoBranding.independenceNotice)
+                    .font(.caption2)
+                    .foregroundStyle(ClaudeCodeTheme.textTertiary)
+                    .multilineTextAlignment(.center)
+                    .frame(maxWidth: .infinity)
+                    .padding(.top, 2)
             }
 
             if isAddingAccount { Spacer(minLength: 0) }
@@ -124,12 +131,12 @@ struct WelcomeWindowView: View {
             }
             .padding(.bottom, 4)
 
-            Text(isAddingAccount ? "Switch account" : "Welcome to Tempo for Claude")
+            Text(isAddingAccount ? "Switch account" : "Welcome to Tempo")
                 .font(.system(size: 26, weight: .bold))
                 .foregroundStyle(ClaudeCodeTheme.textPrimary)
                 .multilineTextAlignment(.center)
             Text(isAddingAccount
-                 ? "Sign in with a different Anthropic account. Tempo keeps each account's data isolated."
+                 ? "Sign in with a different account. Tempo keeps each account's data isolated."
                  : "Track your Claude usage from the menu bar - sessions, weekly limits, and resets at a glance.")
                 .font(.body)
                 .foregroundStyle(ClaudeCodeTheme.textSecondary)
@@ -177,8 +184,8 @@ struct WelcomeWindowView: View {
                 Image(systemName: "person.crop.circle.badge.checkmark")
                     .font(.system(size: 16, weight: .semibold))
                 Text(isAddingAccount
-                     ? "Sign in with a different Anthropic account"
-                     : "Sign in with Anthropic")
+                     ? "Sign in with a different account"
+                     : "Sign in to your account")
                     .font(.headline)
             }
             .foregroundStyle(.white)
@@ -380,7 +387,7 @@ struct WelcomeWindowView: View {
                     .font(.system(size: 10))
                     .foregroundStyle(ClaudeCodeTheme.warning)
                     .padding(.top, 2)
-                Text("Single-account only. The CLI does not expose which Anthropic account is active.")
+                Text("Single-account only. The CLI does not expose which account is active.")
                     .font(.caption2)
                     .foregroundStyle(ClaudeCodeTheme.textTertiary)
                     .multilineTextAlignment(.leading)
@@ -440,7 +447,7 @@ struct WelcomeWindowView: View {
             isRestoringSession = false
         } else {
             isRestoringSession = false
-            cliRestoreError = "No active Claude Code CLI session was found. Sign in with Anthropic instead."
+            cliRestoreError = "No active Claude Code CLI session was found. Use the browser sign-in instead."
         }
     }
 
