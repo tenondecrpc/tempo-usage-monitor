@@ -1,4 +1,4 @@
-# Tempo for Claude - Roadmap and Backlog
+# Tempo Usage Monitor - Roadmap and Backlog
 
 This is the single planning document for the project.
 

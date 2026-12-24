@@ -108,6 +108,10 @@ struct PreferencesWindowView: View {
                         Text("Current version: \(coordinator.appUpdater.currentVersionDisplay)")
                             .font(.callout)
                             .foregroundStyle(ClaudeCodeTheme.textSecondary)
+                        Text(TempoBranding.independenceNotice)
+                            .font(.caption)
+                            .foregroundStyle(ClaudeCodeTheme.textTertiary)
+                            .fixedSize(horizontal: false, vertical: true)
                     }
 
                     Spacer(minLength: 12)

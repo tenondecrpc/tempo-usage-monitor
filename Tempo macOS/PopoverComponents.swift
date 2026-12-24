@@ -65,7 +65,9 @@ struct SessionPillChip: View {
     var accentColor: Color = ClaudeCodeTheme.accent
 
     var body: some View {
-        HStack(spacing: 0) {
+        // Top alignment keeps the value lines of neighboring chips level
+        // when one label wraps to a second line.
+        HStack(alignment: .top, spacing: 0) {
             // Left-edge accent stripe
             Rectangle()
                 .fill(accentColor)
@@ -142,6 +144,7 @@ struct BurnRateCard: View {
                 }
             }
         }
+        .frame(maxWidth: .infinity, alignment: .leading)
         .padding(12)
         .background(ClaudeCodeTheme.card)
         .overlay {

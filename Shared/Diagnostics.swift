@@ -217,7 +217,7 @@ final class DiagnosticsCenter {
     /// Format:
     ///
     /// ```
-    /// Tempo for Claude diagnostics
+    /// Tempo Usage Monitor diagnostics
     /// App: 1.2.10 (build 16809984)
     /// Bundle: com.tenondev.tempo.claude
     /// OS: macOS 26.0
@@ -240,7 +240,7 @@ final class DiagnosticsCenter {
         let bundleId = bundle.bundleIdentifier ?? "?"
         let os = ProcessInfo.processInfo.operatingSystemVersionString
 
-        lines.append("Tempo for Claude diagnostics")
+        lines.append("\(TempoBranding.appName) diagnostics")
         lines.append("App: \(version) (build \(build))")
         lines.append("Bundle: \(bundleId)")
         lines.append("OS: \(os)")

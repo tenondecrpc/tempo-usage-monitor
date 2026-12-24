@@ -1,4 +1,4 @@
-# Contributing to Tempo for Claude
+# Contributing to Tempo Usage Monitor
 
 Thanks for contributing. This project spans macOS, iOS, and watchOS, so changes should stay narrow, well-documented, and easy to review.
 

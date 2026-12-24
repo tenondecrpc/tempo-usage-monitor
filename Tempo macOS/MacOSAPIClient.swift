@@ -343,7 +343,7 @@ final class MacOSAPIClient {
         // converge on the same accountId, and label the account with the
         // server-supplied display name when available.
         let fallbackId = AccountIdentifier.cliFallbackAccountId(from: tokens.refreshToken)
-        let displayName = profile?.name.flatMap { $0.isEmpty ? nil : $0 } ?? "Anthropic OAuth"
+        let displayName = profile?.name.flatMap { $0.isEmpty ? nil : $0 } ?? "Browser sign-in"
         return Account(
             accountId: fallbackId,
             email: "",

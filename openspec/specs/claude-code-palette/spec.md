@@ -4,54 +4,54 @@
 A `ClaudeCodeTheme` enum (no cases, pure namespace) SHALL be defined in `Shared/ClaudeCodeTheme.swift` and SHALL expose static computed `Color` properties that resolve to dark or light mode values based on the current appearance mode. The dark mode palette SHALL be the default and SHALL match the official Claude Code Dark theme from `palette.ts`:
 
 **Dark Mode Tokens:**
-- `background`: #141413 (RGB 0.078/0.078/0.075)
-- `surface`: #1F1D1A (RGB 0.122/0.114/0.102)
-- `card`: #2B2A27 (RGB 0.169/0.165/0.153)
-- `accent`: #C96442 (RGB 0.788/0.392/0.259)
-- `accentLight`: #D97757 (RGB 0.851/0.467/0.341)
+- `background`: #19191C (RGB 0.098/0.098/0.110)
+- `surface`: #222226 (RGB 0.133/0.133/0.149)
+- `card`: #2C2C32 (RGB 0.173/0.173/0.196)
+- `accent`: #8E64F5 (RGB 0.557/0.392/0.961)
+- `accentLight`: #A98BFA (RGB 0.663/0.545/0.980)
 - `accentMuted`: accent at 15% opacity
-- `textPrimary`: #EAE7DF (RGB 0.918/0.906/0.875)
-- `textSecondary`: #A9A39A (RGB 0.663/0.639/0.604)
-- `textTertiary`: #6B665F (RGB 0.420/0.400/0.373)
-- `border`: #4A473F (RGB 0.290/0.278/0.247)
-- `progressTrack`: #4A473F (RGB 0.290/0.278/0.247)
-- `success`: #9ACA86 (RGB 0.604/0.792/0.525)
-- `warning`: #E8C96B (RGB 0.910/0.788/0.420)
-- `error`: #D47563 (RGB 0.831/0.459/0.388)
-- `info`: #61AAF2 (RGB 0.380/0.667/0.949)
-- `highlight`: #9B87F5 (RGB 0.608/0.529/0.961)
-- `destructive`: #D47563 (alias of error)
+- `textPrimary`: #EEEEF3 (RGB 0.933/0.933/0.953)
+- `textSecondary`: #A0A0AB (RGB 0.627/0.627/0.671)
+- `textTertiary`: #80808B (RGB 0.502/0.502/0.545)
+- `border`: #3E3E46 (RGB 0.243/0.243/0.275)
+- `progressTrack`: #3E3E46 (RGB 0.243/0.243/0.275)
+- `success`: #4CC28D (RGB 0.298/0.761/0.553)
+- `warning`: #F9BB3B (RGB 0.976/0.733/0.231)
+- `error`: #EF5363 (RGB 0.937/0.325/0.388)
+- `info`: #4D99E0 (RGB 0.302/0.600/0.878)
+- `highlight`: #40C4D0 (RGB 0.251/0.769/0.816)
+- `destructive`: #EF5363 (alias of error)
 - `ringTrack`: white at 15% opacity
 - `ringTrackInner`: white at 10% opacity
 
 **Light Mode Tokens:**
-- `background`: #FAF9F5
-- `surface`: #F0EEE6
-- `card`: #EAE7DF
-- `accent`: #CC785C
-- `accentLight`: #C96442
+- `background`: #F8F8FA
+- `surface`: #F0F0F4
+- `card`: #E8E8EE
+- `accent`: #6D3FE0
+- `accentLight`: #7C4DED
 - `accentMuted`: accent at 15% opacity
-- `textPrimary`: #1A1917
-- `textSecondary`: #6B665F
-- `textTertiary`: #8D877D
-- `border`: #D9D5CC
-- `progressTrack`: #D9D5CC
-- `success`: #2E7C4C
-- `warning`: #8A6220
-- `error`: #A84B3A
-- `info`: #207FDE
-- `highlight`: #6A5BCC
-- `destructive`: #A84B3A
+- `textPrimary`: #19191E
+- `textSecondary`: #61616C
+- `textTertiary`: #767682
+- `border`: #D5D5DD
+- `progressTrack`: #D5D5DD
+- `success`: #1B8558
+- `warning`: #946600
+- `error`: #C42A3E
+- `info`: #1E6FC4
+- `highlight`: #0A8594
+- `destructive`: #C42A3E
 - `ringTrack`: black at 10% opacity
 - `ringTrackInner`: black at 8% opacity
 
 #### Scenario: Dark mode colors match hex values
 - **WHEN** appearance mode is `.dark` and a view references `ClaudeCodeTheme.accent`
-- **THEN** the rendered color matches #C96442 (terracotta)
+- **THEN** the rendered color matches #8E64F5 (electric violet)
 
 #### Scenario: Light mode colors match hex values
 - **WHEN** appearance mode is `.light` and a view references `ClaudeCodeTheme.accent`
-- **THEN** the rendered color matches #CC785C (light terracotta)
+- **THEN** the rendered color matches #6D3FE0 (deep violet)
 
 #### Scenario: Enum cannot be instantiated
 - **WHEN** code attempts to create a `ClaudeCodeTheme` instance
@@ -84,14 +84,14 @@ A `ClaudeCodeTheme` enum (no cases, pure namespace) SHALL be defined in `Shared/
 
 #### Scenario: watchOS always dark
 - **WHEN** the watchOS target renders a view referencing `ClaudeCodeTheme.background`
-- **THEN** the color resolves to #141413 regardless of any setting
+- **THEN** the color resolves to #19191C regardless of any setting
 
-### Requirement: AccentColor.colorset populated with terracotta
-All 4 target `AccentColor.colorset` files SHALL be populated with #C96442 for both light and dark appearance variants.
+### Requirement: AccentColor.colorset populated with electric violet
+All 4 target `AccentColor.colorset` files SHALL be populated with #7C4DED for both light and dark appearance variants.
 
-#### Scenario: System controls use terracotta accent
+#### Scenario: System controls use violet accent
 - **WHEN** a native SwiftUI control (e.g., `Toggle`, `Button`) renders with the default accent color
-- **THEN** the control tint matches #C96442
+- **THEN** the control tint matches #7C4DED
 
 ### Requirement: AppearanceMode enum for preference storage
 An `AppearanceMode` enum SHALL be defined with cases `.dark`, `.light`, `.system`. It SHALL conform to `String`, `CaseIterable`, and `Codable`. The default value SHALL be `.dark`.

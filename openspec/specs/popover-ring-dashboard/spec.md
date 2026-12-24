@@ -36,7 +36,7 @@ The popover header title SHALL display "Tempo" (not "Usage for Claude"). Font re
 ### Requirement: Popover uses concentric ring gauges as hero element
 The authenticated menu bar popover SHALL display a concentric ring gauge as its primary visual element. The gauge SHALL consist of:
 - **Outer ring**: weekly utilization, stroke color `ClaudeCodeTheme.info` (blue), lineWidth 8pt, `lineCap .round`
-- **Inner ring**: session utilization, stroke color `ClaudeCodeTheme.accent` (terracotta), lineWidth 10pt, `lineCap .round`, inset from outer ring by 18pt padding
+- **Inner ring**: session utilization, stroke color `ClaudeCodeTheme.accent` (electric violet), lineWidth 10pt, `lineCap .round`, inset from outer ring by 18pt padding
 - **Track rings**: both outer and inner tracks SHALL use `ClaudeCodeTheme.progressTrack` at full opacity behind their fill rings
 - **Center label**: session percentage as `Int` rendered in `.system(size: 28, weight: .bold, design: .rounded)` in `ClaudeCodeTheme.textPrimary`, with "session" label in `.caption2` in `ClaudeCodeTheme.textSecondary` directly below
 - Total ring frame: 150×150pt, centered horizontally in the popover

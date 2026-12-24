@@ -93,8 +93,8 @@ struct UsageGaugeWidget: Widget {
             UsageGaugeWidgetView(entry: entry)
                 .applyClaudeAppearance(entry.appearanceMode)
         }
-        .configurationDisplayName("Claude Usage")
-        .description("Shows your current Claude usage at a glance.")
+        .configurationDisplayName("Tempo Usage")
+        .description("Shows your current usage at a glance.")
         .supportedFamilies([.accessoryCircular])
     }
 }

@@ -155,7 +155,7 @@ struct DetailWindowView: View {
 
     private var windowHeader: some View {
         HStack(alignment: .center) {
-            Text("Tempo for Claude")
+            Text(TempoBranding.appName)
                 .font(.title3.weight(.semibold))
                 .foregroundStyle(ClaudeCodeTheme.textPrimary)
             Spacer()
@@ -1783,7 +1783,7 @@ private struct StatsShareCardView: View {
             VStack(alignment: .leading, spacing: 22) {
                 HStack {
                     VStack(alignment: .leading, spacing: 6) {
-                        Text("Tempo for Claude")
+                        Text(TempoBranding.appName)
                             .font(.system(size: 40, weight: .bold))
                             .foregroundStyle(ClaudeCodeTheme.textPrimary)
                     }
@@ -1961,7 +1961,7 @@ private struct StatsShareCardView: View {
                 }
 
                 HStack {
-                    Text("Tempo for Claude")
+                    Text(TempoBranding.appName)
                         .font(.system(size: 22, weight: .semibold))
                         .foregroundStyle(ClaudeCodeTheme.background)
                     Spacer()

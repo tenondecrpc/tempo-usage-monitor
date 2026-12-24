@@ -140,7 +140,7 @@ private struct TempoIOSRingWidget: Widget {
                 .applyClaudeAppearance(entry.snapshot?.appearanceMode ?? .dark)
         }
         .configurationDisplayName("Tempo Usage")
-        .description("Current Claude usage with a dual ring.")
+        .description("Current usage with a dual ring.")
         .supportedFamilies([.systemSmall])
         .contentMarginsDisabled()
     }
